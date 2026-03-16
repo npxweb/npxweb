@@ -1,16 +1,77 @@
-## Hi there 👋
+# 👋 Hi there, I'm NPX
 
-<!--
-**npxweb/npxweb** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🚀 **Web Application Developer**
+Passionate about building modern, scalable, and user-friendly web applications.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🧑‍💻 About Me
+
+* 💻 Web developer focused on **modern web applications**
+* ⚡ Love working with **JavaScript / TypeScript ecosystems**
+* 🧠 Interested in **AI integrations & developer tools**
+* 🔨 Enjoy building clean, efficient and maintainable code
+* 🌏 Based in Vietnam
+
+---
+
+## ⚙️ Tech Stack
+
+**Languages**
+
+* JavaScript
+* TypeScript
+* HTML / CSS
+
+**Frontend**
+
+* React
+* Next.js
+* TailwindCSS
+
+**Backend**
+
+* Node.js
+* Express / API Development
+
+**Tools**
+
+* Git
+* Docker
+* VS Code
+* Linux
+
+---
+
+## 🚀 What I Like Building
+
+* Modern **Web Applications**
+* **Developer Tools**
+* **AI-powered web apps**
+* Clean **REST APIs**
+* Fast **UI/UX experiences**
+
+---
+
+## 📊 GitHub Stats
+
+*(You can add GitHub stats widgets later)*
+
+---
+
+## 🌱 Currently Learning
+
+* Advanced **system design**
+* **AI integrations for web apps**
+* Scalable backend architecture
+
+---
+
+## 🤝 Connect With Me
+
+* GitHub: https://github.com/npxweb
+* Portfolio: coming soon 🚧
+
+---
+
+⭐ *“Code. Build. Improve. Repeat.”*
